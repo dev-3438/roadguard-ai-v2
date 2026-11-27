@@ -1,0 +1,17 @@
+# Verified direct runtime dependencies (Python 3.13).
+fastapi==0.165.0
+uvicorn==0.54.0
+pydantic==2.14.4
+pymongo==4.20.2
+python-dotenv==1.2.4
+
+# Phase 3 verified CPU-capable detector. Install matching CPU torch wheels first
+# as documented in README to avoid unnecessary CUDA downloads.
+torch==2.9.1
+torchvision==0.24.1
+ultralytics==8.4.220
+safetensors==0.7.0
+Pillow==12.2.0
+opencv-python==5.1.0.95
+numpy==2.5.4
+python-multipart==0.0.22

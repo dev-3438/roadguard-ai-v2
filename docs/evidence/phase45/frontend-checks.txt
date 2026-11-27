@@ -1,0 +1,155 @@
+
+> roadguard-ai-frontend@1.0.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: actual saved AI response preserves labels/confidences/boxes without fabrication
+ok 1 - actual saved AI response preserves labels/confidences/boxes without fabrication
+  ---
+  duration_ms: 2.077517
+  ...
+# Subtest: forged taxonomy, score, bbox and count are rejected
+ok 2 - forged taxonomy, score, bbox and count are rejected
+  ---
+  duration_ms: 0.588377
+  ...
+# Subtest: empty AI findings valid only with null highest severity
+ok 3 - empty AI findings valid only with null highest severity
+  ---
+  duration_ms: 0.202286
+  ...
+# Subtest: nested persisted report adapts UUID, zero coordinates, new category/status and image proxy
+ok 4 - nested persisted report adapts UUID, zero coordinates, new category/status and image proxy
+  ---
+  duration_ms: 0.47471
+  ...
+# Subtest: invalid persisted reports cannot be silently coerced into valid ones
+ok 5 - invalid persisted reports cannot be silently coerced into valid ones
+  ---
+  duration_ms: 0.35477
+  ...
+# Subtest: statistics derive only from validated server counts
+ok 6 - statistics derive only from validated server counts
+  ---
+  duration_ms: 0.519786
+  ...
+# Subtest: inconsistent or unknown live statistics rejected
+ok 7 - inconsistent or unknown live statistics rejected
+  ---
+  duration_ms: 0.327367
+  ...
+# Subtest: pagination adapter follows all pages and rejects duplicates/partial responses
+ok 8 - pagination adapter follows all pages and rejects duplicates/partial responses
+  ---
+  duration_ms: 2.700164
+  ...
+# Subtest: submission serializes manual fields only, never preview detections; PATCH uses detail path
+ok 9 - submission serializes manual fields only, never preview detections; PATCH uses detail path
+  ---
+  duration_ms: 24.820611
+  ...
+# Subtest: service failures remain errors, never demo fallback
+ok 10 - service failures remain errors, never demo fallback
+  ---
+  duration_ms: 0.52411
+  ...
+# Subtest: statistics reflect the supplied dataset, not invented metrics
+ok 11 - statistics reflect the supplied dataset, not invented metrics
+  ---
+  duration_ms: 9.289881
+  ...
+# Subtest: resolution event uses updatedAt rather than creation date
+ok 12 - resolution event uses updatedAt rather than creation date
+  ---
+  duration_ms: 0.910132
+  ...
+# Subtest: same-day creation and resolution count once each
+ok 13 - same-day creation and resolution count once each
+  ---
+  duration_ms: 0.201393
+  ...
+# Subtest: empty dataset has zero counts and no fabricated timeline
+ok 14 - empty dataset has zero counts and no fabricated timeline
+  ---
+  duration_ms: 0.225039
+  ...
+# Subtest: search and all filters combine without changing input
+ok 15 - search and all filters combine without changing input
+  ---
+  duration_ms: 0.258654
+  ...
+# Subtest: empty draft reports all required fields
+ok 16 - empty draft reports all required fields
+  ---
+  duration_ms: 0.177614
+  ...
+# Subtest: zero and geographic boundary coordinates are accepted
+ok 17 - zero and geographic boundary coordinates are accepted
+  ---
+  duration_ms: 0.140761
+  ...
+# Subtest: out-of-range, NaN, whitespace and inherited enum keys are rejected
+ok 18 - out-of-range, NaN, whitespace and inherited enum keys are rejected
+  ---
+  duration_ms: 0.127272
+  ...
+# Subtest: unsupported, empty, oversize and spoofed image files are rejected
+ok 19 - unsupported, empty, oversize and spoofed image files are rejected
+  ---
+  duration_ms: 8.873476
+  ...
+# Subtest: saved drafts discard unknown enum values and cap description length
+ok 20 - saved drafts discard unknown enum values and cap description length
+  ---
+  duration_ms: 0.482775
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1586.128473
+
+> roadguard-ai-frontend@1.0.0 typecheck
+> tsc -b --pretty false
+
+
+> roadguard-ai-frontend@1.0.0 build
+> tsc -b && vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 2355 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                               0.88 kB │ gzip:   0.48 kB
+dist/assets/AnalyticsPage-CAqgi6uL.css        3.37 kB │ gzip:   1.08 kB
+dist/assets/ReportDetailsPage-CjUUryXb.css    4.33 kB │ gzip:   1.24 kB
+dist/assets/ReportIssuePage-v7codxbk.css     10.95 kB │ gzip:   2.67 kB
+dist/assets/MapPage-DjOXEbOJ.css             22.43 kB │ gzip:   8.17 kB
+dist/assets/index-DdeyR0e7.css               50.57 kB │ gzip:  11.95 kB
+dist/assets/index-hM1hu5JA.js                 0.07 kB │ gzip:   0.08 kB
+dist/assets/StatusBadge-DBB7jjcI.js           0.17 kB │ gzip:   0.16 kB
+dist/assets/SeverityBadge-DC4s3rHb.js         0.18 kB │ gzip:   0.16 kB
+dist/assets/clock-3-BDuWJHl8.js               0.18 kB │ gzip:   0.17 kB
+dist/assets/rotate-ccw-BdEJ2mlj.js            0.20 kB │ gzip:   0.18 kB
+dist/assets/info-D8L9FvaM.js                  0.20 kB │ gzip:   0.17 kB
+dist/assets/StatCard-DNrBEKHT.js              0.79 kB │ gzip:   0.43 kB
+dist/assets/ReportDataState-Bxiiq1ZF.js       0.83 kB │ gzip:   0.49 kB
+dist/assets/ErrorState-koxI-E20.js            1.21 kB │ gzip:   0.64 kB
+dist/assets/DetectionPanel-jJ82yMHj.js        2.39 kB │ gzip:   1.12 kB
+dist/assets/filters-DWxmZDfs.js               2.73 kB │ gzip:   1.00 kB
+dist/assets/DataModeBanner-Dl-mznfv.js        2.86 kB │ gzip:   1.28 kB
+dist/assets/ReportsTable-CeFFcSvK.js          3.26 kB │ gzip:   1.36 kB
+dist/assets/DashboardPage-qW9Y8FhN.js         3.93 kB │ gzip:   1.47 kB
+dist/assets/ReportDetailsPage-rhufsMe7.js     7.46 kB │ gzip:   2.76 kB
+dist/assets/AdminDashboardPage-C5J44-OI.js    7.88 kB │ gzip:   3.43 kB
+dist/assets/AnalyticsPage-THti-03i.js         8.51 kB │ gzip:   2.97 kB
+dist/assets/ReportIssuePage-BygevB0P.js      21.58 kB │ gzip:   7.32 kB
+dist/assets/MapPage-Bqp8LJod.js             160.31 kB │ gzip:  47.48 kB
+dist/assets/index-DbWWp2rx.js               371.44 kB │ gzip: 122.13 kB
+dist/assets/ReportCharts-BdAKk12y.js        493.59 kB │ gzip: 139.74 kB
+✓ built in 6.99s

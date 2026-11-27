@@ -1,0 +1,21 @@
+{
+  "repository": "dronefreak/rdd2022-yolov8n",
+  "revision": "8f55222cb7a3e4a9945f6f7543d0583032c60a43",
+  "source_filename": "model.safetensors",
+  "local_filename": "rdd2022-yolov8n.safetensors",
+  "bytes": 6077072,
+  "sha256": "e256a706e193e0f4fa1cf01f92326bb0fcfb0ff1819a6d1de8f12e721dfd3a3b",
+  "architecture": "Ultralytics YOLOv8n, 4-class Detect head",
+  "parameters": 3011628,
+  "ultralytics": "8.4.220",
+  "state_dict_loading": "Safetensors only, strict=True, no pickle",
+  "publisher_declared_license": "AGPL-3.0",
+  "dataset_license": "CC BY-SA 4.0",
+  "class_ids": {
+    "0": "D00 longitudinal_crack",
+    "1": "D10 transverse_crack",
+    "2": "D20 alligator_crack",
+    "3": "D40 pothole"
+  },
+  "notes": "Third-party RDD2022 fine-tune; provenance/limitations and licence obligations in docs/phase3-verification.md. No independent training-history or benchmark audit."
+}

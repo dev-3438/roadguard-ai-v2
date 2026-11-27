@@ -1,0 +1,224 @@
+.analytics-range {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #16263e;
+  border: 1px solid #354d70;
+  border-radius: 6px;
+  padding: 0 12px;
+  color: #a9c5ed;
+}
+.analytics-range select {
+  border: 0;
+  background: none;
+  color: #c4d6f0;
+  font-size: 10px;
+  padding: 12px 20px 12px 0;
+  min-height: 41px;
+  outline: none;
+}
+.analytics-range:focus-within {
+  outline: 2px solid #82b3ff;
+  outline-offset: 3px;
+}
+.analytics-range select option {
+  background: #17283f;
+}
+.analytics-timeline .panel-header > svg {
+  color: #88ace0;
+}
+.analytics-state {
+  margin-bottom: 22px;
+}
+.analytics-chart-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 22px;
+  align-items: start;
+}
+.analytics-chart-grid > .panel {
+  height: 100%;
+}
+.analytics-chart-footer {
+  padding: 0 22px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+.analytics-chart-footer > span:last-child {
+  font-size: 8px;
+  color: #9eb6d8;
+}
+.chart-data-table {
+  border-top: 1px solid var(--line);
+  padding: 14px 20px;
+  background: #0e1a2b;
+}
+.chart-data-table summary {
+  font-size: 9px;
+  color: #a9c6f1;
+  cursor: pointer;
+  width: fit-content;
+}
+.chart-data-table table {
+  width: 100%;
+  margin-top: 17px;
+  font-size: 10px;
+  line-height: 1.8;
+  border-collapse: collapse;
+  text-align: left;
+}
+.chart-data-table caption {
+  text-align: left;
+  color: #a6bbd8;
+  font-size: 9px;
+  padding-bottom: 10px;
+}
+.chart-data-table th,
+.chart-data-table td {
+  border-top: 1px solid #ffffff0b;
+  padding: 8px 5px;
+  font-weight: 400;
+}
+.chart-data-table thead th {
+  font-weight: 550;
+  color: #bcd2f0;
+}
+.chart-data-table tbody th {
+  color: #a9bfdc;
+}
+.chart-data-table td {
+  color: #dae8ff;
+}
+.analytics-insight {
+  padding: 28px;
+  background:
+    radial-gradient(ellipse at top right, #244b7544, transparent 70%), #132137;
+}
+.insight-icon {
+  height: 47px;
+  width: 47px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #3b5c8b;
+  background: #1c385b;
+  color: #97bfff;
+  border-radius: 11px;
+}
+.analytics-insight > .eyebrow {
+  font-size: 7px;
+  letter-spacing: 1px;
+  margin-top: 25px;
+}
+.analytics-insight h2 {
+  font-size: 23px;
+  line-height: 1.45;
+  letter-spacing: -0.6px;
+  font-weight: 550;
+  max-width: 330px;
+}
+.analytics-insight > p:not(.eyebrow) {
+  font-size: 11px;
+  line-height: 2;
+  color: #aabfdd;
+  margin-top: 18px;
+}
+.analytics-insight > div {
+  display: flex;
+  align-items: start;
+  gap: 9px;
+  font-size: 9px;
+  line-height: 1.9;
+  border-top: 1px solid #ffffff13;
+  margin-top: 23px;
+  padding-top: 19px;
+  color: #a9c1e1;
+}
+.analytics-insight > div > svg {
+  color: #9fbae2;
+  margin-top: 2px;
+}
+.analytics-method-note {
+  display: flex;
+  gap: 10px;
+  align-items: start;
+  margin-top: 22px;
+  color: #9fb6d5;
+  font-size: 9px;
+  line-height: 1.9;
+}
+.analytics-method-note > svg {
+  margin-top: 3px;
+  color: #93acd0;
+}
+.analytics-method-note strong {
+  color: #c3d5ed;
+  font-weight: 550;
+}
+@media (max-width: 1250px) {
+  .analytics-chart-grid {
+    gap: 18px;
+  }
+  .analytics-insight {
+    padding: 23px;
+  }
+  .analytics-insight h2 {
+    font-size: 21px;
+  }
+  .analytics-insight > p:not(.eyebrow) {
+    font-size: 10px;
+  }
+  .analytics-chart-footer > span:last-child {
+    font-size: 7px;
+  }
+  .analytics-insight > div {
+    font-size: 8px;
+  }
+}
+@media (max-width: 767px) {
+  .analytics-chart-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .analytics-insight {
+    padding: 25px;
+  }
+  .analytics-insight h2 {
+    font-size: 24px;
+  }
+  .analytics-insight > p:not(.eyebrow) {
+    font-size: 11px;
+  }
+  .analytics-insight > div {
+    font-size: 9px;
+  }
+  .analytics-chart-footer {
+    align-items: start;
+    flex-direction: column;
+    gap: 9px;
+    padding-left: 17px;
+  }
+  .analytics-chart-footer > span:last-child {
+    font-size: 8px;
+  }
+  .analytics-range select {
+    font-size: 11px;
+  }
+  .analytics-method-note {
+    font-size: 8px;
+  }
+  .timeline-frame {
+    height: 270px;
+    padding-right: 11px;
+    padding-left: 10px;
+  }
+  .analytics-timeline .panel-description {
+    font-size: 9px;
+  }
+  .chart-data-table {
+    padding-left: 17px;
+    padding-right: 17px;
+  }
+}

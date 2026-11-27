@@ -1,0 +1,2 @@
+PASS REAL API: photo preview, genuine YOLO labels/confidence/boxes, zero coordinates, honest DB-unavailable submission failure.
+PASS BROWSER FIXTURES (NOT ATLAS): empty/unavailable AI; submission failure/success; details/image/reload; dashboard totals; map markers/status filters; admin failed/successful status and reload; analytics/date range; demo/live isolation; missing detail; 8 routes x 4 widths; no uncaught JS errors.

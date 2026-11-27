@@ -1,0 +1,82 @@
+/home/user/roadguard-ai/backend/.venv/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_real_model_gridfs_report_and_app_restart_persistence (test_atlas_integration.AtlasIntegrationTests.test_real_model_gridfs_report_and_app_restart_persistence) ... skipped 'Real Atlas integration requires explicit isolated test configuration'
+test_all_supported_formats (test_detection.DetectionApiTests.test_all_supported_formats) ... ok
+test_animated_image (test_detection.DetectionApiTests.test_animated_image) ... ok
+test_busy_is_retryable (test_detection.DetectionApiTests.test_busy_is_retryable) ... ok
+test_corrupt_image (test_detection.DetectionApiTests.test_corrupt_image) ... ok
+test_cors_post_preflight (test_detection.DetectionApiTests.test_cors_post_preflight) ... ok
+test_empty_image (test_detection.DetectionApiTests.test_empty_image) ... ok
+test_filename_never_used_as_a_path (test_detection.DetectionApiTests.test_filename_never_used_as_a_path) ... ok
+test_inference_failure_is_sanitized (test_detection.DetectionApiTests.test_inference_failure_is_sanitized) ... Road-damage inference failed (no request data logged).
+ok
+test_invalid_detector_outputs_fail_closed (test_detection.DetectionApiTests.test_invalid_detector_outputs_fail_closed) ... Road-damage inference failed (no request data logged).
+Road-damage inference failed (no request data logged).
+Road-damage inference failed (no request data logged).
+Road-damage inference failed (no request data logged).
+Road-damage inference failed (no request data logged).
+Road-damage inference failed (no request data logged).
+ok
+test_missing_field (test_detection.DetectionApiTests.test_missing_field) ... ok
+test_mocked_all_classes_and_exact_confidences_boxes (test_detection.DetectionApiTests.test_mocked_all_classes_and_exact_confidences_boxes) ... ok
+test_mocked_empty_detections (test_detection.DetectionApiTests.test_mocked_empty_detections) ... ok
+test_model_unavailable_no_fake_predictions (test_detection.DetectionApiTests.test_model_unavailable_no_fake_predictions) ... Verified road-damage model unavailable (no request data logged).
+ok
+test_openapi_documents_multipart_and_output (test_detection.DetectionApiTests.test_openapi_documents_multipart_and_output) ... ok
+test_oversized_dimensions_before_decode (test_detection.DetectionApiTests.test_oversized_dimensions_before_decode) ... ok
+test_oversized_image (test_detection.DetectionApiTests.test_oversized_image) ... ok
+test_oversized_multipart_envelope (test_detection.DetectionApiTests.test_oversized_multipart_envelope) ... ok
+test_real_photo_decode_but_mocked_inference (test_detection.DetectionApiTests.test_real_photo_decode_but_mocked_inference) ... ok
+test_signature_mismatch (test_detection.DetectionApiTests.test_signature_mismatch) ... ok
+test_truncated_image (test_detection.DetectionApiTests.test_truncated_image) ... ok
+test_unknown_signature (test_detection.DetectionApiTests.test_unknown_signature) ... ok
+test_unsupported_mime (test_detection.DetectionApiTests.test_unsupported_mime) ... ok
+test_wrong_field (test_detection.DetectionApiTests.test_wrong_field) ... ok
+test_cached_model_identity (test_detection.PreprocessingAndServiceTests.test_cached_model_identity) ... ok
+test_chunked_body_limit_without_content_length (test_detection.PreprocessingAndServiceTests.test_chunked_body_limit_without_content_length) ... ok
+test_exif_orientation (test_detection.PreprocessingAndServiceTests.test_exif_orientation) ... ok
+test_invalid_ai_configuration_rejected (test_detection.PreprocessingAndServiceTests.test_invalid_ai_configuration_rejected) ... ok
+test_letterbox_rgb_normalization_and_padding (test_detection.PreprocessingAndServiceTests.test_letterbox_rgb_normalization_and_padding) ... ok
+test_missing_checkpoint_failure_cached (test_detection.PreprocessingAndServiceTests.test_missing_checkpoint_failure_cached) ... ok
+test_mocked_raw_model_letterbox_inverse_and_nms (test_detection.PreprocessingAndServiceTests.test_mocked_raw_model_letterbox_inverse_and_nms) ... ok
+test_severity_configurable_and_class_floors (test_detection.PreprocessingAndServiceTests.test_severity_configurable_and_class_floors) ... ok
+test_tampered_checkpoint_rejected_before_deserialization (test_detection.PreprocessingAndServiceTests.test_tampered_checkpoint_rejected_before_deserialization) ... ok
+test_actual_road_photo_twice_with_single_strictly_loaded_model (test_detection.RealInferenceTests.test_actual_road_photo_twice_with_single_strictly_loaded_model) ... Overriding model.yaml nc=80 with nc=4
+ok
+test_ai_unavailable_and_failure_do_not_store (test_reports.ReportApiTests.test_ai_unavailable_and_failure_do_not_store) ... ok
+test_atomic_status_update (test_reports.ReportApiTests.test_atomic_status_update) ... ok
+test_cleanup_on_failed_insert (test_reports.ReportApiTests.test_cleanup_on_failed_insert) ... ok
+test_create_gridfs_bson_and_read (test_reports.ReportApiTests.test_create_gridfs_bson_and_read) ... ok
+test_database_unavailable (test_reports.ReportApiTests.test_database_unavailable) ... ok
+test_forged_detections_rejected (test_reports.ReportApiTests.test_forged_detections_rejected) ... ok
+test_idempotency_retry_and_conflict (test_reports.ReportApiTests.test_idempotency_retry_and_conflict) ... ok
+test_invalid_and_oversized_images (test_reports.ReportApiTests.test_invalid_and_oversized_images) ... ok
+test_invalid_fields (test_reports.ReportApiTests.test_invalid_fields) ... ok
+test_missing_database_credentials (test_reports.ReportApiTests.test_missing_database_credentials) ... ok
+test_missing_gridfs_image (test_reports.ReportApiTests.test_missing_gridfs_image) ... ok
+test_pagination_filters_and_indexes (test_reports.ReportApiTests.test_pagination_filters_and_indexes) ... ok
+test_query_validation (test_reports.ReportApiTests.test_query_validation) ... ok
+test_real_ai_creation_once_with_mock_gridfs (test_reports.ReportApiTests.test_real_ai_creation_once_with_mock_gridfs) ... Overriding model.yaml nc=80 with nc=4
+ok
+test_stats_aggregation_contract_mocked_output (test_reports.ReportApiTests.test_stats_aggregation_contract_mocked_output) ... ok
+test_unknown_and_invalid_ids (test_reports.ReportApiTests.test_unknown_and_invalid_ids) ... ok
+test_allowed_cors (test_system.ApiTests.test_allowed_cors) ... ok
+test_database_not_configured (test_system.ApiTests.test_database_not_configured) ... ok
+test_docs (test_system.ApiTests.test_docs) ... ok
+test_health_without_database (test_system.ApiTests.test_health_without_database) ... ok
+test_missing_route (test_system.ApiTests.test_missing_route) ... ok
+test_root (test_system.ApiTests.test_root) ... ok
+test_untrusted_cors (test_system.ApiTests.test_untrusted_cors) ... ok
+test_versioned_test (test_system.ApiTests.test_versioned_test) ... ok
+test_invalid_uri (test_system.DatabaseTests.test_invalid_uri) ... MongoDB unavailable. Check backend configuration and Atlas network access.
+ok
+test_missing_configuration (test_system.DatabaseTests.test_missing_configuration) ... ok
+test_success_and_cleanup (test_system.DatabaseTests.test_success_and_cleanup) ... ok
+test_unavailable_database (test_system.DatabaseTests.test_unavailable_database) ... MongoDB unavailable. Check backend configuration and Atlas network access.
+ok
+
+----------------------------------------------------------------------
+Ran 62 tests in 8.969s
+
+OK (skipped=1)
+No broken requirements found.

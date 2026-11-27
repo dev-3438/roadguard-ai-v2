@@ -1,0 +1,29 @@
+# Dependencies and virtual environments
+node_modules/
+.venv/
+venv/
+# Local configuration and secrets (retain templates)
+.env
+.env.*
+!.env.example
+# Build and test output
+dist/
+build/
+coverage/
+*.tsbuildinfo
+.playwright/
+test-results/
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+# OS / editor / logs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*.log

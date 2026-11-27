@@ -1,0 +1,25 @@
+{
+  "executed_at_utc": "2026-11-27T07:50:47.659771+00:00",
+  "mocked": false,
+  "transport": "FastAPI TestClient multipart endpoint (also separately checked over HTTP)",
+  "input": "China_Drone_000008.jpg",
+  "input_sha256": "a9754681705e659d7ba568ce813d40029bf4bb8cdd24bca88df510cb94bd3b46",
+  "dataset_revision": "e26867b906e9f74b7b45b5da77e0bed0e3fd9f7e",
+  "dataset_split": "test (publisher's re-split, not challenge test)",
+  "http_status": 200,
+  "first_request_seconds_including_load": 1.2906148359998042,
+  "repeat_response_identical": true,
+  "cached_model_identity_reused": true,
+  "python": "3.13.18",
+  "packages": {
+    "torch": "2.9.1+cpu",
+    "torchvision": "0.24.1+cpu",
+    "ultralytics": "8.4.220",
+    "safetensors": "0.7.0",
+    "Pillow": "12.2.0",
+    "opencv-python": "5.1.0.95",
+    "numpy": "2.5.4",
+    "fastapi": "0.165.0"
+  },
+  "limitation": "One image is a smoke test, not an accuracy benchmark. Overlapping D00/D10 findings are retained, not confirmed independent defects."
+}

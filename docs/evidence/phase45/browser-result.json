@@ -1,0 +1,13 @@
+{
+  "real_ai_browser": true,
+  "database_status": "not_configured",
+  "positive_persistence_tests": "EXPLICIT BROWSER HTTP FIXTURES ONLY — NOT ATLAS",
+  "uncaught_errors": [],
+  "fixture_report_count": 1,
+  "viewport_widths": [
+    320,
+    390,
+    768,
+    1440
+  ]
+}

@@ -1,0 +1,6 @@
+-r requirements.txt
+# Optional: only required to run the backend test suite.
+httpx==0.29.0
+
+# Isolated in-memory database fixtures for unit tests, never application runtime.
+mongomock==4.3.0
